@@ -1,4 +1,3 @@
-<pre><code>
 <!DOCTYPE html>
 
 <html lang="en">
@@ -9116,7 +9115,3 @@ The loader below also handles the "long" format (columns like <em>Transaction</e
 </main>
 </body>
 </html>
-
-
-
-</code></pre>
